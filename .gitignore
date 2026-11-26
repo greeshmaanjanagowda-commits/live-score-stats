@@ -1,0 +1,17 @@
+# Compiled object files
+build/
+*.o
+
+# Compiled executables and binaries
+bin/
+*.exe
+*.out
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
